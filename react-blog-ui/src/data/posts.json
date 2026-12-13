@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": 1,
+    "title": "Introduction to React",
+    "category": "Technology",
+    "author": "John",
+    "date": "2026-12-01",
+    "description": "Learn the basics of React and how to build modern user interfaces."
+  },
+  {
+    "id": 2,
+    "title": "Future of Artificial Intelligence",
+    "category": "AI",
+    "author": "Sarah",
+    "date": "2026-12-02",
+    "description": "Explore how artificial intelligence is changing the world."
+  },
+  {
+    "id": 3,
+    "title": "Healthy Lifestyle Tips",
+    "category": "Lifestyle",
+    "author": "David",
+    "date": "2026-12-03",
+    "description": "Simple habits to maintain a healthy and balanced lifestyle."
+  },
+  {
+    "id": 4,
+    "title": "Understanding JavaScript",
+    "category": "Technology",
+    "author": "Alex",
+    "date": "2026-12-04",
+    "description": "Understand JavaScript fundamentals and improve your programming skills."
+  },
+  {
+    "id": 5,
+    "title": "Machine Learning Basics",
+    "category": "AI",
+    "author": "Emma",
+    "date": "2026-12-05",
+    "description": "Discover machine learning concepts and real-world applications."
+  },
+  {
+    "id": 6,
+    "title": "Travel and Adventure",
+    "category": "Lifestyle",
+    "author": "Mike",
+    "date": "2026-12-06",
+    "description": "Discover beautiful places and enjoy exciting travel experiences."
+  }
+]
